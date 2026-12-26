@@ -10,7 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:contract": "cargo test",
-    "play": "tsx --env-file=.env scripts/play.mts"
+    "play": "tsx --env-file=.env --conditions=react-server scripts/play.mts"
   },
   "dependencies": {
     "@creit.tech/stellar-wallets-kit": "2.8.0",

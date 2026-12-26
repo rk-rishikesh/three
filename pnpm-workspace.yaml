@@ -1,0 +1,16 @@
+allowBuilds:
+  esbuild: true
+  sharp: false
+  unrs-resolver: false
+# The wallet kit ships every wallet it knows. WalletConnect and hardware wallets are not offered here,
+# and @reown/appkit 1.8.21 asks for a version of @solana/errors that was never published.
+overrides:
+  "@reown/appkit": "-"
+  "@walletconnect/sign-client": "-"
+  "@walletconnect/types": "-"
+  "@trezor/connect-web": "-"
+  "@ledgerhq/hw-app-str": "-"
+  "@ledgerhq/hw-transport": "-"
+  "@ledgerhq/hw-transport-webusb": "-"
+  "@hot-wallet/sdk": "-"
+  "@metamask/connect-stellar": "-"

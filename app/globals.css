@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --font-sign: var(--font-shoulders), "Arial Narrow", sans-serif;
+}
+
+@theme {
+  --color-ink: #0a0a0c;
+  --color-card: #141418;
+  --color-raised: #1f1f26;
+  --color-line: rgb(255 255 255 / 0.12);
+  --color-fg: #f5f3f8;
+  --color-muted: #b3b0bf;
+  --color-lamp: #ffb53d;
+  --color-paper: #fff5e2;
+  --color-print: #17130c;
+  --color-wax: #c9183a;
+}
+
+@layer base {
+  html { background: var(--color-ink); color-scheme: dark; }
+  body { background: var(--color-ink); color: var(--color-fg); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  h1, h2 { font-family: var(--font-sign); font-weight: 800; line-height: 1.02; text-wrap: balance; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 3px solid #35a9ff; outline-offset: 2px; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    min-height: 2.75rem; padding: 0.5rem 1.25rem; border-radius: 0.5rem; font-weight: 650;
+    transition: background-color 120ms ease, opacity 120ms ease;
+  }
+  .btn:disabled { opacity: 0.5; }
+  .btn-main { background: var(--color-lamp); color: var(--color-print); }
+  .btn-main:hover:not(:disabled) { background: #ffc566; }
+  .btn-line { border: 1.5px solid var(--color-line); }
+  .btn-line:hover:not(:disabled) { background: var(--color-raised); }
+  .hash { font-family: ui-monospace, Menlo, monospace; font-size: 0.8125rem; overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

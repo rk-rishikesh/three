@@ -38,9 +38,9 @@ export function Case({ id }: { id: number }) {
     <main>
       <header className="sticky top-0 z-10 border-b border-line bg-ink">
         <div className="wrap flex min-h-16 items-center justify-between gap-4 py-2">
-          <p className="font-bold" role="timer">
+          <a href="#verdict" className="font-bold whitespace-nowrap" role="timer">
             {view.culprit !== null ? 'Case closed' : closed ? 'Time is up' : <>Closes in <span className="text-lamp tabular-nums">{clock(secondsLeft ?? 0)}</span></>}
-          </p>
+          </a>
           <WalletChip />
         </div>
       </header>
@@ -62,7 +62,7 @@ export function Case({ id }: { id: number }) {
             </div>
             <h2 className="mt-6 mb-2 font-sans text-base font-bold">What you can count on</h2>
             <ul className="max-w-prose list-disc space-y-1 pl-5">
-              <li>One of the four did it alone. Only that person lies, and only about where they were.</li>
+              <li>One of the four did it alone. Only that person lies: about where they were, and about taking it.</li>
               <li>If two stories don’t fit together, one of those two did it.</li>
               <li>The thing on the step came from whoever did it. More than one person could have it on them, so ask.</li>
             </ul>

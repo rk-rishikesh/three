@@ -63,7 +63,7 @@ export function Interview({ id, clue, talks, onTalk }: { id: number; clue: Clue;
       </div>
 
       <div className="mt-3 rounded-lg bg-card">
-        <div ref={list} className="h-80 space-y-3 overflow-y-auto p-4 sm:p-5" aria-live="polite" tabIndex={0} role="log" aria-label={`What ${suspect.name} said`}>
+        <div ref={list} className="h-64 space-y-3 sm:h-80 overflow-y-auto p-4 sm:p-5" aria-live="polite" tabIndex={0} role="log" aria-label={`What ${suspect.name} said`}>
           {!talk.length && waiting !== who && <p className="text-muted">{suspect.job}. Ask {suspect.name} something.</p>}
           {talk.map((line, index) =>
             line.who === 'player' ? (

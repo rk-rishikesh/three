@@ -68,7 +68,7 @@ export function Verdict({ view, closed, onChange }: { view: CaseView; closed: bo
   const prize = `${view.prize / 1e7} XLM`
 
   return (
-    <section>
+    <section id="verdict" className="scroll-mt-24">
       <Envelope open={revealed} className="mb-5 w-full" />
 
       {revealed ? (
